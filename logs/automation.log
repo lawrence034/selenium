@@ -1,0 +1,9 @@
+2026-01-19 10:52:16 INFO  TestBase:18 - Launching Chrome browser
+2026-01-19 10:53:31 INFO  TestBase:18 - Launching Chrome browser
+2026-01-19 10:53:34 INFO  TestBase:23 - Opening application URL
+2026-01-19 10:53:37 INFO  TestBase:32 - Closing browser
+2026-01-19 10:53:38 INFO  TestBase:35 - print message in console
+2026-01-19 11:04:04 INFO  TestBase:19 - Launching Chrome browser
+2026-01-19 11:04:08 INFO  TestBase:24 - Opening application URL
+2026-01-19 11:04:11 INFO  TestBase:33 - Closing browser
+2026-01-19 11:04:12 INFO  TestBase:36 - print message in console
